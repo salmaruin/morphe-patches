@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-03T12:43:38",
-  "description": "Morphe Patches v2.5.0-dev.10 with the Copy transcript fixes (test build): copies the language the transcript panel opens with; copy button before the panel menu button; Shorts menu item greyed out without captions.",
-  "download_url": "https://github.com/salmaruin/morphe-patches/releases/download/copytranscript-salmaruin2/patches-2.5.0-dev.10-salmaruin.2.mpp",
+  "created_at": "2026-12-03T14:41:13",
+  "description": "Morphe Patches v2.5.0-dev.11 with the Copy transcript changes (test build): panel language, button order, Shorts greying, Include chapters, long press options.",
+  "download_url": "https://github.com/salmaruin/morphe-patches/releases/download/copytranscript-salmaruin5/patches-2.5.0-dev.11-salmaruin.5.mpp",
   "signature_download_url": "",
-  "version": "2.5.0-dev.10+salmaruin.2",
+  "version": "2.5.0-dev.11+salmaruin.5",
   "public_key": "YsHQpjO1NWCqxj559Q4/5zOTYJ98xgMRJ1SJ0E9hZ+4="
 }
