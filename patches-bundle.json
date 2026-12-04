@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-04T02:50:07",
+  "created_at": "2026-12-04T03:11:11",
   "description": "Morphe Patches v2.5.0-dev.11 with the Copy transcript long press PR (test build).",
-  "download_url": "https://github.com/salmaruin/morphe-patches/releases/download/copytranscript-salmaruin8/patches-2.5.0-dev.11-salmaruin.8.mpp",
+  "download_url": "https://github.com/salmaruin/morphe-patches/releases/download/copytranscript-salmaruin9/patches-2.5.0-dev.11-salmaruin.9.mpp",
   "signature_download_url": "",
-  "version": "2.5.0-dev.11+salmaruin.8",
+  "version": "2.5.0-dev.11+salmaruin.9",
   "public_key": "YsHQpjO1NWCqxj559Q4/5zOTYJ98xgMRJ1SJ0E9hZ+4="
 }
